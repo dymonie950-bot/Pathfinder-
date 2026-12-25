@@ -1,1 +1,21 @@
-
+{
+  "geode": "6.1.0",
+  "version": "1.0.0",
+  "id": "yourname.autoplay",
+  "name": "AutoPlay",
+  "developer": "yourname",
+  "description": "Automatically plays cube levels.",
+  "gd": {
+    "win": "2.2091",
+    "android64": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "settings": {
+    "autoplay": {
+      "name": "Enable Autoplay",
+      "type": "bool",
+      "default": false
+    }
+  }
+}
