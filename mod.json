@@ -1,9 +1,9 @@
 {
   "geode": "6.1.0",
   "version": "1.0.0",
-  "id": "yourname.autoplay",
+  "id": "dymonie950-bot.pathfinder.autoplay",
   "name": "AutoPlay",
-  "developer": "yourname",
+  "developer": "dymonie950-bot",
   "description": "Automatically plays cube levels.",
   "gd": {
     "win": "2.2091",
